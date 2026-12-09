@@ -3,7 +3,7 @@
   "name": "io.github.lijiumixin/unhidea-research-mcp",
   "title": "Unhidea Wall Street Research MCP",
   "description": "Wall Street sell-side equity research MCP: 14 tools for search, cross-bank packs, and replay.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://unhidea.com/en/mcp",
   "repository": {
     "url": "https://github.com/lijiumixin/unhidea-research-mcp",
@@ -13,6 +13,22 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.unhidea.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://unhidea.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://unhidea.com/favicon-96x96.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ]
     }
   ]
 }
