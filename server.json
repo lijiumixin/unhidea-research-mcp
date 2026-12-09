@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.lijiumixin/unhidea-research-mcp",
-  "title": "UnHideA Wall Street Research MCP",
+  "title": "Unhidea Wall Street Research MCP",
   "description": "Wall Street sell-side equity research MCP: 14 tools for search, cross-bank packs, and replay.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://unhidea.com/en/mcp",
   "repository": {
     "url": "https://github.com/lijiumixin/unhidea-research-mcp",

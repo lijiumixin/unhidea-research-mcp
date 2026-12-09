@@ -1,8 +1,8 @@
-# UnHideA Research MCP Server
+# Unhidea Research MCP Server
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.lijiumixin%2Funhidea--research--mcp-6366f1.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lijiumixin%2Funhidea-research-mcp/versions/latest)
-[![UnHideA Wall Street Research MCP connector](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp)
-[![UnHideA Research MCP Server on AI Agents Listing](https://aiagentslisting.com/unhidea-research-mcp-server/badge.svg?claim=d7632f86cdd60455ccd08e6c266d154c)](https://aiagentslisting.com/mcp/unhidea-research-mcp-server)
+[![Unhidea Wall Street Research MCP connector](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lijiumixin/unhidea-research-mcp)
+[![Unhidea Research MCP Server on AI Agents Listing](https://aiagentslisting.com/unhidea-research-mcp-server/badge.svg?claim=d7632f86cdd60455ccd08e6c266d154c)](https://aiagentslisting.com/mcp/unhidea-research-mcp-server)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP-111827.svg)](https://unhidea.com/en/mcp)
 [![Auth](https://img.shields.io/badge/Auth-OAuth%202.0%20%2B%20Bearer-2563eb.svg)](https://unhidea.com/en/mcp)
 [![Tools](https://img.shields.io/badge/Tools-14-16a34a.svg)](#available-tools)
@@ -10,20 +10,20 @@
 
 **Remote Streamable HTTP & OAuth 2.0 Model Context Protocol (MCP) server for Wall Street sell-side equity research, cross-institution company packs, sourced rating/target-price histories, and point-in-time research replay.**
 
-- **Official MCP Registry ID:** `io.github.lijiumixin/unhidea-research-mcp` (`v1.0.0`)
+- **Official MCP Registry ID:** `io.github.lijiumixin/unhidea-research-mcp` (`v1.0.1`)
 - **Remote Endpoint:** `https://mcp.unhidea.com/mcp`
 - **Transport:** Streamable HTTP
 - **Authentication:** OAuth 2.0 Dynamic Client Registration (`research:read`, `research:write`) or personal Bearer key (`Authorization: Bearer <key>`)
 - **Documentation & Key Setup:** https://unhidea.com/en/mcp (中文说明：https://unhidea.com/zh-hans/mcp)
 - **Live Company & Bank Hubs:** [Companies](https://unhidea.com/en/companies) · [Institutions](https://unhidea.com/en/institutions) · [Research Library](https://unhidea.com/en/library)
 - **Companion Open Dataset (MIT):** [wall-street-research-entities](https://github.com/lijiumixin/wall-street-research-entities) (405 global companies + 73 sell-side institutions across 11 languages)
-- **Updates on X:** https://x.com/UnHideA
+- **Updates on X:** https://x.com/Unhidea
 
 ---
 
-## Why UnHideA Research MCP?
+## Why Unhidea Research MCP?
 
-Most financial MCP servers only expose raw price quotes or SEC filings. **UnHideA Research MCP** focuses on **institutional sell-side equity research** (Goldman Sachs, Morgan Stanley, J.P. Morgan, Citi, Bank of America, Bernstein, Evercore ISI, HSBC, Nomura, Barclays, Deutsche Bank, and more) with strict grounding and point-in-time hygiene:
+Most financial MCP servers only expose raw price quotes or SEC filings. **Unhidea Research MCP** focuses on **institutional sell-side equity research** (Goldman Sachs, Morgan Stanley, J.P. Morgan, Citi, Bank of America, Bernstein, Evercore ISI, HSBC, Nomura, Barclays, Deutsche Bank, and more) with strict grounding and point-in-time hygiene:
 
 - **Cross-bank comparison packs** (`research_pack`) to see where Wall Street desks agree or split on one company
 - **Sourced ratings, price targets, and forecast verification** (`research_metric_history`, `research_forecast_outcomes`) matched by period, currency, unit, and basis
@@ -74,7 +74,7 @@ Supported scopes:
 
 | Tool | Purpose |
 | --- | --- |
-| `search` | Find published UnHideA research by title, institution, ticker, topic, keyword, or date (deduplicated per original report, with on-site PDF reader links where archived). |
+| `search` | Find published Unhidea research by title, institution, ticker, topic, keyword, or date (deduplicated per original report, with on-site PDF reader links where archived). |
 | `fetch` | Retrieve the public synopsis, verbatim section excerpts, and archived PDF reader URL for a research ID. |
 | `research_pack` | Pull latest coverage on a tagged company, cross-institution views, and prior reports from the latest covering desk. |
 | `research_updates` | Track new research across multiple tickers or topics over a rolling window (default 7 days). |
@@ -104,5 +104,5 @@ Supported scopes:
 
 - Website: https://unhidea.com/en/
 - Support: help@unhidea.com
-- X: https://x.com/UnHideA
+- X: https://x.com/Unhidea
 - Documentation & manifest license: [MIT](LICENSE)
